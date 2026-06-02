@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | Fundación Peludas Narices</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <img src="Imagenespeludasnarices/Peludasnarices.png" alt="Logo Fundación Peludas Narices">
+      <span class="brand-name">Peludas <span>Narices</span></span>
+    </a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" hidden>
+    <label for="nav-toggle" class="hamburger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </label>
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="about.html">Nosotros</a></li>
+      <li><a href="gallery.html">Galería</a></li>
+      <li><a href="adopt.html">Adoptar</a></li>
+      <li><a href="contact.html" class="active btn-nav">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <div class="page-hero">
+    <p class="breadcrumb"><a href="index.html">Inicio</a> / Contacto</p>
+    <h1>Hablemos</h1>
+    <p>Resolvemos tus dudas sobre adopción, voluntariado y donaciones</p>
+  </div>
+
+  <!-- OPCIONES DE AYUDA -->
+  <section class="help-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Opciones</span>
+        <h2>Cómo podemos ayudarte</h2>
+        <span class="line"></span>
+      </div>
+      <div class="help-cards">
+        <div class="help-card">
+          <h3>Adopción</h3>
+          <p>Quiero adoptar un animal y necesito orientación sobre el proceso.</p>
+          <a href="adopt.html" class="btn btn-primary">Ver animales</a>
+        </div>
+        <div class="help-card">
+          <h3>Donación</h3>
+          <p>Deseo hacer un aporte económico o en especie.</p>
+          <a href="#contacto" class="btn btn-outline">Donar</a>
+        </div>
+        <div class="help-card">
+          <h3>Voluntariado</h3>
+          <p>Quiero unirme al equipo de voluntarios.</p>
+          <a href="#contacto" class="btn btn-gold">Unirme</a>
+        </div>
+        <div class="help-card">
+          <h3>Rescate urgente</h3>
+          <p>Encontré un animal en situación de peligro.</p>
+          <a href="tel:+573001234567" class="btn btn-primary">Llamar ahora</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO PRINCIPAL -->
+  <section id="contacto" class="contact-layout">
+    <div class="container">
+      <div class="contact-info">
+        <h3>Información de Contacto</h3>
+        <div class="contact-info-items">
+          <div class="contact-info-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <strong>Correo electrónico</strong>
+              <span>fundacion@peludasnarices.org</span>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <strong>Teléfono / WhatsApp</strong>
+              <span>+57 300 123 4567</span>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <strong>Ubicación</strong>
+              <span>Cúcuta, Norte de Santander, Colombia</span>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <strong>Horario de atención</strong>
+              <span>Lunes a Viernes · 9:00 – 18:00<br>Sábado · 10:00 – 14:00</span>
+            </div>
+          </div>
+        </div>
+
+        <h4>Redes Sociales</h4>
+        <div class="social-links">
+          <a href="https://instagram.com/peludasnarices" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://facebook.com/peludasnarices" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://wa.me/573001234567" class="social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <!-- FORMULARIO -->
+      <div class="contact-form-wrap">
+        <h3>Envíanos un mensaje</h3>
+        <form action="#" method="post" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nombre">Nombre <span class="req">*</span></label>
+              <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+            </div>
+            <div class="form-group">
+              <label for="apellidos">Apellidos <span class="req">*</span></label>
+              <input type="text" id="apellidos" name="apellidos" placeholder="Tus apellidos" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="ciudad">Ciudad <span class="req">*</span></label>
+            <input type="text" id="ciudad" name="ciudad" placeholder="Tu ciudad" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Correo electrónico <span class="req">*</span></label>
+            <input type="email" id="email" name="email" placeholder="tucorreo@ejemplo.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="telefono">Teléfono (opcional)</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="+57 300 123 4567">
+          </div>
+
+          <div class="form-group">
+            <label for="tipo">Tipo de consulta <span class="req">*</span></label>
+            <select id="tipo" name="tipo" required>
+              <option value="" disabled selected>Selecciona una opción</option>
+              <option value="adopcion">Adopción</option>
+              <option value="donacion">Donación</option>
+              <option value="voluntariado">Voluntariado</option>
+              <option value="info">Información general</option>
+              <option value="otro">Otro</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="mensaje">Mensaje <span class="req">*</span></label>
+            <textarea id="mensaje" name="mensaje" placeholder="Cuéntanos en qué podemos ayudarte..." required></textarea>
+          </div>
+
+          <div class="form-submit">
+            <button type="submit" class="btn btn-primary">
+              <i class="fas fa-paper-plane"></i> Enviar mensaje
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-main">
+      <div class="footer-brand">
+        <div class="brand-logo">
+          <img src="Imagenespeludasnarices/Peludasnarices.png" alt="Logo">
+          <h3>Peludas <span>Narices</span></h3>
+        </div>
+        <p>Fundación dedicada al rescate, cuidado y adopción responsable de animales.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Páginas</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="about.html">Nosotros</a></li>
+          <li><a href="gallery.html">Galería</a></li>
+          <li><a href="adopt.html">Adoptar</a></li>
+          <li><a href="contact.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="mailto:fundacion@peludasnarices.org">fundacion@peludasnarices.org</a></li>
+          <li><a href="tel:+573001234567">+57 300 123 4567</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Fundación Peludas Narices. Todos los derechos reservados.</span>
+    </div>
+  </footer>
+
+</body>
+</html>
